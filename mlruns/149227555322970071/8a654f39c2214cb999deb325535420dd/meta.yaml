@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/149227555322970071/8a654f39c2214cb999deb325535420dd/artifacts
+end_time: 1747839782282
+entry_point_name: ''
+experiment_id: '149227555322970071'
+lifecycle_stage: active
+run_id: 8a654f39c2214cb999deb325535420dd
+run_name: painted-auk-374
+run_uuid: 8a654f39c2214cb999deb325535420dd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1747839780115
+status: 3
+tags: []
+user_id: shubha

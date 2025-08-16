@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/149227555322970071/c5c19b821c694d0985fc84621bfb8a53/artifacts
+end_time: 1748018405585
+entry_point_name: ''
+experiment_id: '149227555322970071'
+lifecycle_stage: active
+run_id: c5c19b821c694d0985fc84621bfb8a53
+run_name: peaceful-mule-226
+run_uuid: c5c19b821c694d0985fc84621bfb8a53
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748018392185
+status: 3
+tags: []
+user_id: shubha

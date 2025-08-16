@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/149227555322970071/077b12794cf141aea64faddfb358a90f/artifacts
+end_time: 1747843081794
+entry_point_name: ''
+experiment_id: '149227555322970071'
+lifecycle_stage: active
+run_id: 077b12794cf141aea64faddfb358a90f
+run_name: rebellious-grouse-45
+run_uuid: 077b12794cf141aea64faddfb358a90f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1747842947751
+status: 3
+tags: []
+user_id: shubha

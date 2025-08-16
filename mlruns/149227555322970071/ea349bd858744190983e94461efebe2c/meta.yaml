@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/149227555322970071/ea349bd858744190983e94461efebe2c/artifacts
+end_time: 1747839651331
+entry_point_name: ''
+experiment_id: '149227555322970071'
+lifecycle_stage: active
+run_id: ea349bd858744190983e94461efebe2c
+run_name: unleashed-squid-493
+run_uuid: ea349bd858744190983e94461efebe2c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1747839648737
+status: 3
+tags: []
+user_id: shubha

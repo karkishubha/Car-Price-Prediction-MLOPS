@@ -1,0 +1,286 @@
+Mileage
+Horsepower
+Avg_MPG
+Year_1986
+Year_1987
+Year_1990
+Year_1994
+Year_1997
+Year_1998
+Year_1999
+Year_2000
+Year_2001
+Year_2002
+Year_2003
+Year_2004
+Year_2005
+Year_2006
+Year_2007
+Year_2008
+Year_2009
+Year_2010
+Year_2011
+Year_2012
+Year_2013
+Year_2014
+Year_2015
+Year_2016
+Year_2017
+Year_2018
+Year_2019
+Year_2020
+Year_2021
+Year_2022
+Year_2023
+Year_2024
+Displacement_0.0L
+Displacement_1.2L
+Displacement_1.3L
+Displacement_1.4L
+Displacement_1.5L
+Displacement_1.6L
+Displacement_1.8L
+Displacement_2.0L
+Displacement_2.1L
+Displacement_2.2L
+Displacement_2.3L
+Displacement_2.4L
+Displacement_2.5L
+Displacement_2.7L
+Displacement_2.8L
+Displacement_2.9L
+Displacement_3.0L
+Displacement_3.2L
+Displacement_3.3L
+Displacement_3.4L
+Displacement_3.5L
+Displacement_3.6L
+Displacement_3.7L
+Displacement_3.8L
+Displacement_3.9L
+Displacement_4.0L
+Displacement_4.2L
+Displacement_4.3L
+Displacement_4.4L
+Displacement_4.5L
+Displacement_4.6L
+Displacement_4.7L
+Displacement_4.8L
+Displacement_5.0L
+Displacement_5.2L
+Displacement_5.3L
+Displacement_5.4L
+Displacement_5.5L
+Displacement_5.6L
+Displacement_5.7L
+Displacement_5.8L
+Displacement_6.0L
+Displacement_6.1L
+Displacement_6.2L
+Displacement_6.4L
+Displacement_6.5L
+Displacement_6.6L
+Displacement_6.7L
+Displacement_6.8L
+Displacement_7.3L
+Valves_12.0V
+Valves_16.0V
+Valves_20.0V
+Valves_24.0V
+Valves_32.0V
+Valves_36.0V
+Valves_40.0V
+Valves_48.0V
+Valves_50.0V
+Valves_60.0V
+Valves/Cylinder_1.0
+Valves/Cylinder_2.0
+Valves/Cylinder_3.0
+Valves/Cylinder_4.0
+Valves/Cylinder_5.0
+Drivetrain_4WD
+Drivetrain_AWD
+Drivetrain_FWD
+Drivetrain_RWD
+Drivetrain_Unknown
+Fuel type_Diesel
+Fuel type_E85 Flex Fuel
+Fuel type_Electric Fuel System
+Fuel type_Gasoline
+Fuel type_Hybrid
+Fuel type_MHEV (mild hybrid electric vehicle)
+Fuel type_Unknown
+Transmission_1-Speed Automatic
+Transmission_1-Speed CVT with Overdrive
+Transmission_10-Speed Automatic
+Transmission_10-Speed Automatic with Overdrive
+Transmission_10-Speed Manual
+Transmission_1AT
+Transmission_2-Speed Automatic
+Transmission_2.0L
+Transmission_4-Speed Automatic
+Transmission_5-Speed
+Transmission_5-Speed Automatic
+Transmission_5-Speed Automatic with Overdrive
+Transmission_5-Speed Manual
+Transmission_5-Speed with ECT
+Transmission_6-Spd Aisin F21-250 PHEV Auto Trans
+Transmission_6-Speed
+Transmission_6-Speed Automatic
+Transmission_6-Speed Automatic Electronic with Overdrive
+Transmission_6-Speed Automatic with Auto-Shift
+Transmission_6-Speed Automatic with Sequential Shift
+Transmission_6-Speed Automatic with Sequential Shift ECT
+Transmission_6-Speed Automatic with Sportmatic
+Transmission_6-Speed Manual
+Transmission_6-Speed Shiftable Automatic
+Transmission_6-speed automatic
+Transmission_7-Speed
+Transmission_7-Speed Automatic
+Transmission_7-Speed Automatic S tronic
+Transmission_7-Speed Automatic with Auto-Shift
+Transmission_7-Speed DSGA? Automatic w/ 4MO
+Transmission_7-Speed Manual
+Transmission_8 Speed Elect Controlled Auto Transmission w/Inte.
+Transmission_8-SPEED A/T
+Transmission_8-Spd Auto 8HP75 Trans
+Transmission_8-Speed
+Transmission_8-Speed A/T
+Transmission_8-Speed Automatic
+Transmission_8-Speed Automatic with Auto-Shift
+Transmission_8-Speed Automatic with Overdrive
+Transmission_8-Speed Automatic with SHIFTRONIC
+Transmission_8-Speed Automatic with Tiptronic
+Transmission_8-Speed Manual
+Transmission_8-Speed Shiftable Automatic
+Transmission_9-Spd 948TE Auto Trans
+Transmission_9-Speed Automatic
+Transmission_9-Speed Automatic with Overdrive
+Transmission_9-speed automatic
+Transmission_A
+Transmission_Aisin 6-Speed Automatic
+Transmission_Auto, 8-Spd Tiptronic
+Transmission_Automatic
+Transmission_Automatic 5-Speed
+Transmission_Automatic 6-Speed
+Transmission_Automatic 7G-TRONIC
+Transmission_Automatic CVT
+Transmission_Automatic Xtronic CVT
+Transmission_Automatic with Geartronic
+Transmission_Automatic with Tiptronic
+Transmission_Automatic, 10-Spd w/Sport Mode
+Transmission_Automatic, 6-Spd
+Transmission_Automatic, 8-Spd w/Direct & Sequential Shift
+Transmission_CVT
+Transmission_CVT with Xtronic
+Transmission_DFT
+Transmission_IVT
+Transmission_Manual
+Transmission_SHIFTRONIC
+Transmission_Shiftronic
+Transmission_Single-Speed Automatic
+Transmission_Variable
+Transmission_ZF 8-Speed Automatic
+Transmission_automatic
+Transmission_continuously variable (cvt)
+Transmission_continuously variable automatic
+Transmission_direct drive
+Transmission_–
+Brand_Acura
+Brand_Alfa
+Brand_Aston
+Brand_Audi
+Brand_BMW
+Brand_Bentley
+Brand_Buick
+Brand_Cadillac
+Brand_Chevrolet
+Brand_Chrysler
+Brand_Dodge
+Brand_FIAT
+Brand_Ferrari
+Brand_Fisker
+Brand_Ford
+Brand_GMC
+Brand_Genesis
+Brand_Honda
+Brand_Hummer
+Brand_Hyundai
+Brand_INFINITI
+Brand_Jaguar
+Brand_Jeep
+Brand_Kia
+Brand_Lamborghini
+Brand_Land
+Brand_Lexus
+Brand_Lincoln
+Brand_MINI
+Brand_Maserati
+Brand_Mazda
+Brand_McLaren
+Brand_Mercedes-Benz
+Brand_Mercury
+Brand_Mitsubishi
+Brand_Nissan
+Brand_Polestar
+Brand_Pontiac
+Brand_Porsche
+Brand_RAM
+Brand_Rivian
+Brand_Rolls-Royce
+Brand_Scion
+Brand_Subaru
+Brand_Tesla
+Brand_Toyota
+Brand_Volkswagen
+Brand_Volvo
+Brand_smart
+Configuration_H4
+Configuration_H6
+Configuration_I3
+Configuration_I4
+Configuration_I5
+Configuration_I6
+Configuration_Unknown
+Configuration_V10
+Configuration_V12
+Configuration_V6
+Configuration_V8
+Configuration_W12
+Fuel_Injection_System_DDI
+Fuel_Injection_System_DI
+Fuel_Injection_System_FLEXIBLE FUEL
+Fuel_Injection_System_GDI
+Fuel_Injection_System_MPFI
+Fuel_Injection_System_MPI
+Fuel_Injection_System_PDI
+Fuel_Injection_System_PORT/DIRECT
+Fuel_Injection_System_SMPI
+Fuel_Injection_System_SPFI
+Fuel_Injection_System_Unknown
+Camshaft_Arrangement_DEVCT
+Camshaft_Arrangement_DOHC
+Camshaft_Arrangement_HEMI
+Camshaft_Arrangement_OHV
+Camshaft_Arrangement_SOHC
+Camshaft_Arrangement_Unknown
+Forced_Induction_NATURAL ASPIRATION
+Forced_Induction_SUPERCHARGED
+Forced_Induction_SUPERCHARGER
+Forced_Induction_TURBO
+Forced_Induction_TURBOCHARGED
+Forced_Induction_TURBODIESEL
+Forced_Induction_TWIN TURBO
+Forced_Induction_TWINPOWER
+Forced_Induction_Unknown
+Technology_DURAMAX
+Technology_ECOBOOST
+Technology_ECOTEC3
+Technology_PENTASTAR
+Technology_POWERSTROKE
+Technology_PZEV
+Technology_SMARTSTREAM
+Technology_TI-VCT
+Technology_TURBOMAX
+Technology_Unknown
+Technology_VORTEC

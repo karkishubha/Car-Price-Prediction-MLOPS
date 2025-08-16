@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/149227555322970071/230d8e4e1e9443c68776daf30e3399d5/artifacts
+end_time: 1747840362832
+entry_point_name: ''
+experiment_id: '149227555322970071'
+lifecycle_stage: active
+run_id: 230d8e4e1e9443c68776daf30e3399d5
+run_name: charming-mule-48
+run_uuid: 230d8e4e1e9443c68776daf30e3399d5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1747840349464
+status: 3
+tags: []
+user_id: shubha

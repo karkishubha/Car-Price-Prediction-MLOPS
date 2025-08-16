@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/149227555322970071/2cb27f9321b740a3b9b35c593c1ba76a/artifacts
+end_time: 1748018462696
+entry_point_name: ''
+experiment_id: '149227555322970071'
+lifecycle_stage: active
+run_id: 2cb27f9321b740a3b9b35c593c1ba76a
+run_name: chill-skink-34
+run_uuid: 2cb27f9321b740a3b9b35c593c1ba76a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748018453242
+status: 3
+tags: []
+user_id: shubha

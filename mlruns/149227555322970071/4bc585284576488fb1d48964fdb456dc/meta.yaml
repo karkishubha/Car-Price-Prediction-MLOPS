@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/149227555322970071/4bc585284576488fb1d48964fdb456dc/artifacts
+end_time: 1747841865022
+entry_point_name: ''
+experiment_id: '149227555322970071'
+lifecycle_stage: active
+run_id: 4bc585284576488fb1d48964fdb456dc
+run_name: judicious-gull-81
+run_uuid: 4bc585284576488fb1d48964fdb456dc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1747841860231
+status: 3
+tags: []
+user_id: shubha

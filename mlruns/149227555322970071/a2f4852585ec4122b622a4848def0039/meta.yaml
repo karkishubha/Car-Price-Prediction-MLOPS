@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/149227555322970071/a2f4852585ec4122b622a4848def0039/artifacts
+end_time: 1747741470154
+entry_point_name: ''
+experiment_id: '149227555322970071'
+lifecycle_stage: active
+run_id: a2f4852585ec4122b622a4848def0039
+run_name: bold-snake-266
+run_uuid: a2f4852585ec4122b622a4848def0039
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1747741339790
+status: 3
+tags: []
+user_id: shubha

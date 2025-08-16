@@ -1,0 +1,26 @@
+# Virtual environments
+cars/
+venv/
+.venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+
+
+
+# Model artifacts
+models/
+mlartifacts/
+*.pkl
+*.joblib
+*.h5
+*.onnx
+*.pt
+*.ckpt
+

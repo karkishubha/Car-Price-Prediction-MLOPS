@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/149227555322970071/a9336d46a20b422597bf9aafc41a0ff9/artifacts
+end_time: 1747714381344
+entry_point_name: ''
+experiment_id: '149227555322970071'
+lifecycle_stage: active
+run_id: a9336d46a20b422597bf9aafc41a0ff9
+run_name: fearless-deer-260
+run_uuid: a9336d46a20b422597bf9aafc41a0ff9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1747714373140
+status: 3
+tags: []
+user_id: shubha

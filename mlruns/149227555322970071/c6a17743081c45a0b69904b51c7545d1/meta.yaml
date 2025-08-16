@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/149227555322970071/c6a17743081c45a0b69904b51c7545d1/artifacts
+end_time: 1747801420710
+entry_point_name: ''
+experiment_id: '149227555322970071'
+lifecycle_stage: active
+run_id: c6a17743081c45a0b69904b51c7545d1
+run_name: rogue-newt-494
+run_uuid: c6a17743081c45a0b69904b51c7545d1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1747801414168
+status: 3
+tags: []
+user_id: shubha

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/149227555322970071/7d85e06817ad4bb29e972ca2d2b342e4/artifacts
+end_time: 1747741171025
+entry_point_name: ''
+experiment_id: '149227555322970071'
+lifecycle_stage: active
+run_id: 7d85e06817ad4bb29e972ca2d2b342e4
+run_name: fun-mule-622
+run_uuid: 7d85e06817ad4bb29e972ca2d2b342e4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1747741163397
+status: 3
+tags: []
+user_id: shubha

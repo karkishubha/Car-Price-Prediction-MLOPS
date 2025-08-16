@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/149227555322970071/38f406e5bbf54e5fa2f2fabd9160634b/artifacts
+end_time: 1747839671378
+entry_point_name: ''
+experiment_id: '149227555322970071'
+lifecycle_stage: active
+run_id: 38f406e5bbf54e5fa2f2fabd9160634b
+run_name: monumental-smelt-121
+run_uuid: 38f406e5bbf54e5fa2f2fabd9160634b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1747839669320
+status: 3
+tags: []
+user_id: shubha
